@@ -14,6 +14,14 @@ Porting still requires Android 12L build-system and device configuration
 updates, compatible kernel and vendor components, and device testing. A
 successful build alone would not establish stability.
 
+The imported `BoardConfig.mk` also requests permissive SELinux. That setting
+must not ship in a stable release; the policy needs to be ported and validated
+with SELinux enforcing.
+
+[`BUILDING.md`](BUILDING.md) and [`manifests/sheldon.xml`](manifests/sheldon.xml)
+provide an unverified source-sync and first-build starting point. The current
+tree is expected to need porting work before it builds against LineageOS 19.1.
+
 ## Source
 
 The initial device-tree files are from

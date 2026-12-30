@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <project
+        name="Lorenzo567875/lineageos-sheldon-19.1"
+        path="device/amazon/sheldon"
+        remote="github"
+        revision="lineage-19.1" />
+    <project
+        name="vendor-mtk-sources/android_kernel_amazon_sheldon"
+        path="kernel/amazon/mt8695"
+        remote="github"
+        revision="28bcfb12d102ad47e78468bb4ce7faf4314fa7dc" />
+    <project
+        name="LineageOS/android_device_mediatek_sepolicy"
+        path="device/mediatek/sepolicy"
+        remote="github"
+        revision="e67bb2ceaa55da9aa15e64509f11b5a80a29dc97" />
+</manifest>
